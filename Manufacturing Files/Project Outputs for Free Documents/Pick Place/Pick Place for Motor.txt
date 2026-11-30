@@ -1,0 +1,70 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\Motor_PCB\Project Outputs for Free Documents\Pick Place\Pick Place for Motor.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       30/11/26
+Time:       00:24
+Revision:   4fd256ce84fa6c8829fe1eed92673fbc606684da
+Variant:    No variations
+Units used: mil
+
+Designator Comment                  Layer       Footprint                   Center-X(mil) Center-Y(mil) Rotation Description                                                                                                       
+U4         SHT40-AD1B-R2            TopLayer    FP-SHT40-AD1B-R2-MFG        1323.370      121.000       0        "SENSOR HUMIDITY 100 RH SMD"                                                                                      
+R20        0R3J                     TopLayer    RESC0603(1608)_L            1144.531      152.495       180      "Jumper 0603 (1608 Metric)"                                                                                       
+R19        0R3J                     TopLayer    RESC0603(1608)_L            1144.531      87.787        180      "Jumper 0603 (1608 Metric)"                                                                                       
+P2         61300311121              TopLayer    61300311121                 2341.348      174.515       180      "THT Vertical Pin Header WR-PHD, Pitch 2.54 mm, Single Row, 3 pins"                                               
+C18        0603B104K500CT           TopLayer    FP-0603B104K500CT-IPC_C     1417.031      120.999       270      "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+C17        GMK316BJ106KL-T          BottomLayer FP-MK316L-MFG               3025.053      1139.153      90       "CAP CER 10UF 35V X5R 1206"                                                                                       
+R19        RC0603FR-0710KL          TopLayer    FP-RC0603-0_55-IPC_C        2610.466      1529.000      90       "RES 10K OHM 1% 1/10W 0603"                                                                                       
+C16        0603B104K500CT           BottomLayer FP-0603B104K500CT-IPC_C     1923.224      1139.153      270      "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+Y1         XRCGE25M000FBA1BR0       TopLayer    FP-XRCGE-F-A_nbr-MFG        1219.346      446.008       0        "25 MHz Crystal 8pF100ohm  4-SMD"                                                                                 
+U4         SN74LVC1G125DCKR         TopLayer    DCK0005A_M                  1402.181      961.657       0        "Single Bus Buffer Gate With 3-State Outputs, DCK0005A, LARGE T&R"                                                
+U3         LAN8720AI-CP             TopLayer    MCHP-QFN-24_V               1154.374      724.354       90       "RMII 10/100 Ethernet Transceiver with HP Auto-MDIX Support, -40 to 85 degC, 24-Pin QFN, RoHS, Tray"              
+U2         CP2102N-A02-GQFN24R      TopLayer    FP-CP2102N-A02-GQFN24R-MFG  2597.695      549.514       180      "IC USB TO UART BRIDGE QFN24"                                                                                     
+U1         Voltage-Regulator_Enable TopLayer    SOT-23-5                    2541.206      999.389       90       ""                                                                                                                
+SW2        430156043736             TopLayer    430156043736                2991.591      1453.283      90       "Switch Tactile Spst-no 0.05A 12V"                                                                                
+SW1        430156043736             TopLayer    430156043736                960.000       1316.511      0        "Switch Tactile Spst-no 0.05A 12V"                                                                                
+R18        RCP0603W50R0GEB          TopLayer    FP-RCP0603W-MFG             2090.504      226.000       180      "RES SMD 50 OHM 2% 1.5W 0603"                                                                                     
+R17        RCP0603W50R0GEB          TopLayer    FP-RCP0603W-MFG             1281.275      1293.318      180      "RES SMD 50 OHM 2% 1.5W 0603"                                                                                     
+R16        RC0603JR-07330RL         TopLayer    RESC1608X55X25LL10T15       2601.841      1261.757      270      "Chip Resistor, 330 Ohm, +/- 5%, 50 V, -55 to 155 degC, 0603 (1608 Metric), -40 to 155 degC, RoHS, Tape and Reel" 
+R15        RC0603JR-07330RL         TopLayer    RESC1608X55X25LL10T15       1281.275      1381.901      180      "Chip Resistor, 330 Ohm, +/- 5%, 50 V, -55 to 155 degC, 0603 (1608 Metric), -40 to 155 degC, RoHS, Tape and Reel" 
+R14        RC0603FR-0720KL          TopLayer    FP-RC0603-0_55-IPC_C        2662.468      705.005       0        "RES 20K OHM 1% 1/10W 0603"                                                                                       
+R13        RC0603FR-0720KL          BottomLayer FP-RC0603-0_55-IPC_C        2499.082      736.186       0        "RES 20K OHM 1% 1/10W 0603"                                                                                       
+R12        RC0603FR-0720KL          BottomLayer FP-RC0603-0_55-IPC_C        2406.358      640.027       270      "RES 20K OHM 1% 1/10W 0603"                                                                                       
+R11        RC0603FR-075K1L          BottomLayer RESC1608X55X25ML10T15       2802.343      484.366       180      ""                                                                                                                
+R10        RC0603FR-075K1L          BottomLayer RESC1608X55X25ML10T15       3035.358      627.918       180      ""                                                                                                                
+R9         RC0603FR-0710KL          BottomLayer FP-RC0603-0_55-IPC_C        2654.012      689.257       180      "RES 10K OHM 1% 1/10W 0603"                                                                                       
+R8         RC0603FR-0710KL          TopLayer    FP-RC0603-0_55-IPC_C        1711.000      295.902       0        "RES 10K OHM 1% 1/10W 0603"                                                                                       
+R7         RK73H1JTTD1212F          TopLayer    RESC1608X55X30ML20T10       973.082       642.609       180      ""                                                                                                                
+R2         RC0603JR-07330RL         TopLayer    RESC1608X55X25LL10T15       318.531       1206.468      0        "Chip Resistor, 330 Ohm, +/- 5%, 50 V, -55 to 155 degC, 0603 (1608 Metric), -40 to 155 degC, RoHS, Tape and Reel" 
+R1         RC0603JR-07330RL         TopLayer    RESC1608X55X25LL10T15       318.531       349.636       0        "Chip Resistor, 330 Ohm, +/- 5%, 50 V, -55 to 155 degC, 0603 (1608 Metric), -40 to 155 degC, RoHS, Tape and Reel" 
+P1         S2B-PH-K-S(LF)(SN)       TopLayer    JST-S2B-PH-K-S_V            2878.759      1139.153      90       "Male Header, Pitch 2 mm, 1 x 2 Position, Height 4.8 mm, Tail Length 3.4 mm, -25 to 85 degC, RoHS, Bulk"          
+MD1        "ESP32-WROOM-32UE (4MB)" TopLayer    FP-ESP32-WROOM-32UE_4MB-MFG 1922.043      840.118       90       "RX TXRX MODULE WIFI U.FL SMD"                                                                                    
+J3         TSW-102-12-T-S           TopLayer    FP-TSW-102-12-T-S-MFG       2197.000      357.000       0        "CONN HEADER VERT 2POS 2.54MM"                                                                                    
+J2         USB4085-GF-A             TopLayer    FP-USB4085-GF-A-MFG         2987.455      544.257       90       "CONN RCPT USB2.0 TYPE C 24POS RA"                                                                                
+J1         ARJM11D7-009-AB-EW2      TopLayer    ABRACON_ARJM11D7-009-AB-EW2 530.571       773.764       270      ""                                                                                                                
+FB2        MI0603L221R-10           TopLayer    FP-MI0603-MFG               1060.132      464.708       180      "FERRITE BEAD 220 OHM 0603 1LN"                                                                                   
+FB1        MI0603L221R-10           BottomLayer FP-MI0603-MFG               505.702       789.657       270      "FERRITE BEAD 220 OHM 0603 1LN"                                                                                   
+D6         LTW-C191DS5              TopLayer    FP-LTW-C191DS5-MFG          2090.504      133.795       0        "LED AMBER CHIP SMD"                                                                                              
+D5         LTW-C191DS5              TopLayer    FP-LTW-C191DS5-MFG          1404.277      1293.318      180      "LED BLUE CHIP SMD"                                                                                               
+D4         LTW-C191DS5              TopLayer    FP-LTW-C191DS5-MFG          2563.406      1369.000      0        "LED RED CHIP SMD"                                                                                                
+D3         LTW-C191DS5              TopLayer    FP-LTW-C191DS5-MFG          1404.277      1381.901      180      "LED GREEN CHIP SMD"                                                                                              
+D2         PMEG3010BER,115          TopLayer    FP-SOD123W-MFG              2743.631      1123.572      90       "DIODE SCHOTTKY 30V 1A SOD123W"                                                                                   
+D1         PMEG3010BER,115          TopLayer    FP-SOD123W-MFG              2743.631      891.122       270      "DIODE SCHOTTKY 30V 1A SOD123W"                                                                                   
+C15        0603YG105ZAT2A           TopLayer    CAPC1608X90X35LL15T15       2655.186      977.736       270      ""                                                                                                                
+C14        GRM188R61A106ME69J       TopLayer    FP-GRM188-0_15-IPC_C        2483.363      1171.555      90       "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 10uF, X5R, 15%, 20%, 10V"                          
+C13        GRM188R61A106ME69J       TopLayer    FP-GRM188-0_15-IPC_C        2527.816      857.656       0        "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 10uF, X5R, 15%, 20%, 10V"                          
+C12        GRM188R61A106ME69J       TopLayer    FP-GRM188-0_15-IPC_C        2795.358      610.028       90       "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 10uF, X5R, 15%, 20%, 10V"                          
+C11        0603B104K500CT           TopLayer    FP-0603B104K500CT-IPC_C     1030.171      1507.549      180      "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+C10        0603B104K500CT           TopLayer    FP-0603B104K500CT-IPC_C     2802.000      1537.000      270      "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+C9         GRM188R61A106ME69J       TopLayer    FP-GRM188-0_15-IPC_C        1597.823      295.902       180      "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 10uF, X5R, 15%, 20%, 10V"                          
+C8         GRM188R61A106ME69J       TopLayer    FP-GRM188-0_15-IPC_C        1597.823      382.684       180      "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 10uF, X5R, 15%, 20%, 10V"                          
+C7         0603YG105ZAT2A           TopLayer    CAPC1608X90X35LL15T15       1710.999      383.019       0        ""                                                                                                                
+C6         0603YG105ZAT2A           TopLayer    CAPC1608X90X35LL15T15       1268.047      564.078       0        ""                                                                                                                
+C5         GRM188R61A106ME69J       TopLayer    FP-GRM188-0_15-IPC_C        1062.740      372.274       180      "Chip Multilayer Ceramic Capacitors for General Purpose, 0603, 10uF, X5R, 15%, 20%, 10V"                          
+C4         0603B104K500CT           TopLayer    FP-0603B104K500CT-IPC_C     1314.771      709.000       0        "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+C3         0603B104K500CT           TopLayer    FP-0603B104K500CT-IPC_C     1007.534      821.153       90       "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+C2         0603B104K500CT           TopLayer    FP-0603B104K500CT-IPC_C     1069.428      548.764       180      "CAP CER 0.1UF 50V X7R 0603"                                                                                      
+C1         0603B104K500CT           BottomLayer FP-0603B104K500CT-IPC_C     589.531       779.073       270      "CAP CER 0.1UF 50V X7R 0603"                                                                                      

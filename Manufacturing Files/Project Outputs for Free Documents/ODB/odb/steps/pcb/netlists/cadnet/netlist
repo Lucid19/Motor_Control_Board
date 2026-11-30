@@ -1,0 +1,57 @@
+UNITS=MM
+H optimize n staggered n
+$0 $NONE$
+$1 +5
+$2 CRS_DV
+$3 EN
+$4 GND
+$5 GPIO0
+$6 HS_SDA
+$7 HS_SDL
+$8 LEAK_OUT
+$9 LED
+$10 MDC
+$11 MDIO
+$12 NetC1_2
+$13 NetC2_1
+$14 NetC6_1
+$15 NetC13_1
+$16 NetC17_2
+$17 NetD3_2
+$18 NetD4_2
+$19 NetD5_2
+$20 NetD6_2
+$21 NetJ1_9
+$22 NetJ1_10
+$23 NetJ1_11
+$24 NetJ1_12
+$25 NetJ2_A5
+$26 NetJ2_B5
+$27 NetR7_1
+$28 NetR9_2
+$29 NetR12_1
+$30 NetR13_2
+$31 NetU3_4
+$32 NetU3_5
+$33 NetU3_14
+$34 PWM
+$35 RD_N
+$36 RD_P
+$37 RST
+$38 RXD_N
+$39 RXD_P
+$40 RXLED
+$41 TD_N
+$42 TD_P
+$43 TXD_N
+$44 TXD_P
+$45 TXEN
+$46 TXLED
+$47 UART_N
+$48 UART_P
+$49 USB_D_N
+$50 USB_D_P
+$51 VCC
+#
+#Netlist points
+#

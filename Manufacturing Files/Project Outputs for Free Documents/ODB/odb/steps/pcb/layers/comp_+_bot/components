@@ -1,0 +1,241 @@
+UNITS=MM
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+@2 .no_pop
+@3 .comp_ignore
+@4 .comp_variant_list
+@5 .placement_layer
+
+#
+#Component attribute text strings
+#
+
+# CMP 0
+CMP 11 76.83634874 28.93448874 270 N C17 GMK316BJ106KL-T ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Case_Code_(Imperial) '1206'
+PRP Case_Code_(Metric) '3216'
+PRP Case/Package '1206'
+PRP Construction 'Flat'
+PRP Dielectric 'X5R'
+PRP Height '1.6mm'
+PRP Length '3.2mm'
+PRP Max_Operating_Temperature '85°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Pins '2'
+PRP Package_Quantity '2000'
+PRP Packaging 'Tape and Reel'
+PRP Resistor_Type 'Ceramic'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'M'
+PRP Termination 'SMD/SMT'
+PRP Thickness '0.071inch'
+PRP Tolerance '10%'
+PRP Voltage_Rating '35V'
+PRP Voltage_Rating_(DC) '35V'
+PRP Width '1.6mm'
+TOP 0 76.83634874 27.2344896 270 N 4 31 1
+TOP 1 76.83634874 30.63448788 270 N 16 2 2
+#
+# CMP 1
+CMP 5 48.84989214 28.93448874 90 N C16 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 48.84989214 29.54817814 90 N 51 11 1
+TOP 1 48.84989214 28.32079934 90 N 4 28 2
+#
+# CMP 2
+CMP 12 63.47669296 18.69911932 180 N R13 RC0603FR-0720KL ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Rectangular'
+PRP Depth '0.8mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.022inch'
+PRP Lead_Free 'Lead Free'
+PRP Length '0.063inch'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '100mW'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Pins '2'
+PRP Number_of_Terminations '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Power_Rating '100mW'
+PRP REACH_SVHC 'No SVHC'
+PRP Resistance '20kR'
+PRP Resistance_Tolerance '1%'
+PRP Resistor_Type 'Thick Film'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'RC'
+PRP Size_Code '0603'
+PRP Technology 'THICK FILM'
+PRP Temperature_Coefficient '100ppm/°C'
+PRP Termination 'SMD/SMT'
+PRP Tolerance '1%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Width '0.031inch'
+TOP 0 62.79998616 18.69911932 0 N 29 0 1
+TOP 1 64.15339976 18.69911932 0 N 30 2 2
+#
+# CMP 3
+CMP 12 61.1214932 16.25669088 90 N R12 RC0603FR-0720KL ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Rectangular'
+PRP Depth '0.8mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.022inch'
+PRP Lead_Free 'Lead Free'
+PRP Length '0.063inch'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '100mW'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Pins '2'
+PRP Number_of_Terminations '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Power_Rating '100mW'
+PRP REACH_SVHC 'No SVHC'
+PRP Resistance '20kR'
+PRP Resistance_Tolerance '1%'
+PRP Resistor_Type 'Thick Film'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'RC'
+PRP Size_Code '0603'
+PRP Technology 'THICK FILM'
+PRP Temperature_Coefficient '100ppm/°C'
+PRP Termination 'SMD/SMT'
+PRP Tolerance '1%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Width '0.031inch'
+TOP 0 61.1214932 16.93339768 90 N 29 1 1
+TOP 1 61.1214932 15.57998408 90 N 4 9 2
+#
+# CMP 4
+CMP 23 71.17950458 12.30289386 0 N R11 RC0603FR-075K1L ;0=1,1=0.5500
+PRP Manufacturer 'Yageo'
+PRP Part_Number 'RC0603FR-075K1L'
+TOP 0 71.92950562 12.30289386 270 N 25 1 1
+TOP 1 70.42950608 12.30289386 270 N 4 37 2
+#
+# CMP 5
+CMP 23 77.0981059 15.94911974 0 N R10 RC0603FR-075K1L ;0=1,1=0.5500
+PRP Manufacturer 'Yageo'
+PRP Part_Number 'RC0603FR-075K1L'
+TOP 0 77.84810694 15.94911974 270 N 4 46 1
+TOP 1 76.3481074 15.94911974 270 N 26 1 2
+#
+# CMP 6
+CMP 12 67.41189972 17.50712018 0 N R9 RC0603FR-0710KL ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Rectangular'
+PRP Depth '0.8mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.45mm'
+PRP Lead_Free 'Lead Free'
+PRP Lead_Pitch '0.3mm'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '100mW'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Pins '2'
+PRP Number_of_Terminations '2'
+PRP Packaging 'Tape and Reel'
+PRP Power_Rating '100mW'
+PRP Resistance '10kR'
+PRP Resistance_Tolerance '1%'
+PRP Resistor_Type 'Thick Film'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'RC'
+PRP Size_Code '0603'
+PRP Temperature_Coefficient '100ppm/°C'
+PRP Termination 'SMD/SMT'
+PRP Tolerance '1%'
+PRP Voltage_Rating '75V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Weight '7.1E-05oz'
+PRP Width '0.8mm'
+TOP 0 68.08860652 17.50712018 180 N 51 29 1
+TOP 1 66.73519292 17.50712018 180 N 28 1 2
+#
+# CMP 7
+CMP 10 12.84483842 20.05729288 90 N FB1 MI0603L221R-10 ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Core_Material 'Ferrite'
+PRP Current_Rating '2A'
+PRP DC_Resistance_(DCR) '50mR'
+PRP Depth '0.8mm'
+PRP Height '0.8mm'
+PRP Impedance '220R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Material 'Ferrite'
+PRP Max_Current_Rating '2A'
+PRP Max_DC_Current '2A'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-40°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Lines '1'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Shielding 'Unshielded'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100MHz'
+PRP Weight '0.000192oz'
+PRP Width '0.031inch'
+TOP 0 12.84483842 20.85729382 90 N 51 10 1
+TOP 1 12.84483842 19.25729194 90 N 12 2 2
+#
+# CMP 8
+CMP 5 14.97409248 19.78846436 90 N C1 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 14.97409248 20.40215376 90 N 4 60 1
+TOP 1 14.97409248 19.17477496 90 N 12 3 2
+#

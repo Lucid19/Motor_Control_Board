@@ -1,0 +1,1145 @@
+UNITS=MM
+#
+#Component attribute names
+#
+@0 .comp_mount_type
+@1 .comp_height
+@2 .no_pop
+@3 .comp_ignore
+@4 .comp_variant_list
+@5 .placement_layer
+
+#
+#Component attribute text strings
+#
+
+# CMP 0
+CMP 14 33.61358784 3.0734 0 N U4 SHT40-AD1B-R2 ;0=1,1=0.0000
+TOP 0 32.9135867 3.4733992 0 N 6 0 1
+TOP 1 32.9135867 2.6734008 0 N 7 1 2
+TOP 2 34.31358898 2.6734008 0 N 51 28 3
+TOP 3 34.31358898 3.4733992 0 N 4 49 4
+#
+# CMP 1
+CMP 21 29.07109248 3.8733857 180 N R20 0R3J ;0=1,1=0.6000
+PRP Case/Package '0603'
+PRP Max_Operating_Temperature ''
+PRP Min_Operating_Temperature ''
+PRP Mounting_Technology 'SMT'
+PRP Pins '2'
+PRP Power ''
+PRP RoHS_Compliant ''
+PRP Tolerance ''
+PRP Value '0'
+PRP Voltage_Rating ''
+TOP 0 29.77109362 3.87338316 90 N 6 2 1
+TOP 1 28.37109134 3.87338316 90 N 51 12 2
+#
+# CMP 2
+CMP 21 29.07109502 2.22979234 180 N R19 0R3J ;0=1,1=0.6000
+PRP Case/Package '0603'
+PRP Max_Operating_Temperature ''
+PRP Min_Operating_Temperature ''
+PRP Mounting_Technology 'SMT'
+PRP Pins '2'
+PRP Power ''
+PRP RoHS_Compliant ''
+PRP Tolerance ''
+PRP Value '0'
+PRP Voltage_Rating ''
+TOP 0 29.77109616 2.2297898 90 N 7 2 1
+TOP 1 28.37109388 2.2297898 90 N 51 26 2
+#
+# CMP 3
+CMP 1 59.47024682 4.43267338 180 N P2 61300311121 ;0=2,1=8.5400
+PRP Color 'Black'
+PRP Connector_Type 'Male Pin'
+PRP Contact_Material 'Gold'
+PRP Contact_Mating_Length '5.9944mm'
+PRP Contact_Plating 'Gold'
+PRP Contact_Resistance '20mO'
+PRP Current_Rating '3A'
+PRP Gender 'Male'
+PRP Height '8.94mm'
+PRP Lead_Free 'Lead Free'
+PRP Lead_Pitch '2.54mm'
+PRP Max_Operating_Temperature '105°C'
+PRP Min_Operating_Temperature '-40°C'
+PRP Mount 'Through Hole'
+PRP Number_of_Contacts '3'
+PRP Number_of_Pins '3'
+PRP Number_of_Positions '3'
+PRP Number_of_Rows '1'
+PRP Operating_Supply_Voltage '250V'
+PRP Orientation 'Vertical'
+PRP Packaging 'Bulk'
+PRP Pitch '2.54mm'
+PRP RoHS 'Compliant'
+PRP Termination 'Solder'
+PRP Voltage_Rating '250V'
+TOP 0 62.01024682 4.43267338 180 N 51 16 1
+TOP 1 59.47024682 4.43267338 180 N 8 0 2
+TOP 2 56.93024682 4.43267338 180 N 4 2 3
+#
+# CMP 4
+CMP 5 35.9925874 3.07338222 90 N C18 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 35.9925874 3.68707162 90 N 4 53 1
+TOP 1 35.9925874 2.45969282 90 N 51 27 2
+#
+# CMP 5
+CMP 21 66.30583386 38.8366 270 N R19 RC0603FR-0710KL ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Rectangular'
+PRP Depth '0.8mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.45mm'
+PRP Lead_Free 'Lead Free'
+PRP Lead_Pitch '0.3mm'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '100mW'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Pins '2'
+PRP Number_of_Terminations '2'
+PRP Packaging 'Tape and Reel'
+PRP Power_Rating '100mW'
+PRP Resistance '10kR'
+PRP Resistance_Tolerance '1%'
+PRP Resistor_Type 'Thick Film'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'RC'
+PRP Size_Code '0603'
+PRP Temperature_Coefficient '100ppm/°C'
+PRP Termination 'SMD/SMT'
+PRP Tolerance '1%'
+PRP Voltage_Rating '75V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Weight '7.1E-05oz'
+PRP Width '0.8mm'
+TOP 0 66.30583386 38.1598932 270 N 51 22 1
+TOP 1 66.30583386 39.5133068 270 N 5 5 2
+#
+# CMP 6
+CMP 18 30.9713884 11.32859304 0 N Y1 XRCGE25M000FBA1BR0 ;0=1,1=0.0000
+TOP 0 30.29638848 10.82859404 0 N 31 1 1
+TOP 1 31.64638832 10.82859404 0 N 0 41 2
+TOP 2 31.64638832 11.82859204 0 N 32 2 3
+TOP 3 30.29638848 11.82859204 0 N 0 44 4
+#
+# CMP 7
+CMP 4 35.61540756 24.42609288 0 N U4 SN74LVC1G125DCKR ;0=1,1=1.1000
+PRP 3-State_Output 'Yes'
+PRP Bits(#) '1'
+PRP DatasheetVersion 'SCES223T'
+PRP F_@_Nom_Voltage(Max)(Mhz) '150'
+PRP Generic_Part_Number 'SN74LVC1G125'
+PRP ICC_@_Nom_Voltage(Max)(mA) '0.01'
+PRP Input_Type 'CMOS/TTL'
+PRP Logic 'True'
+PRP Manufacturer 'Texas Instruments'
+PRP Operating_Temperature_Range(C) '-40 to 125,-40 to 85'
+PRP Output_Drive_(IOL/IOH)(Max)(mA) '32/-32'
+PRP Output_Type 'CMOS'
+PRP PackageReference 'DCK0005A'
+PRP Rating 'Catalog'
+PRP Schmitt_Trigger 'No'
+PRP Sub-Family 'Non-Inverting Buffer/Driver'
+PRP Technology_Family 'LVC'
+PRP tpd_@_Nom_Voltage(Max)(ns) '9,5.5,4.5,4'
+PRP VCC(Max)(V) '5.5'
+PRP VCC(Min)(V) '1.65'
+PRP Voltage(Nom)(V) '1.8,2.5,3.3,5'
+TOP 0 34.39040874 25.07609412 270 N 3 0 1
+TOP 1 34.39040874 24.42609288 270 N 33 2 2
+TOP 2 34.39040874 23.77609418 270 N 0 43 3
+TOP 3 36.84040892 23.77609418 270 N 5 4 4
+TOP 4 36.84040892 25.07609412 270 N 0 39 5
+#
+# CMP 8
+CMP 20 29.32109452 18.3985916 270 N U3 LAN8720AI-CP ;0=1,1=1.0000
+PRP Category 'IntegratedCircuits(ICs)'
+PRP Datasheet_URL 'http://ww1.microchip.com/downloads/en/DeviceDoc/8720a.pdf'
+PRP Datasheet_Version 'Rev. 1.4, 08/2012'
+PRP Dynamic_Catalog 'PhysicalLayerTransceiver'
+PRP Family 'Interface-Drivers,Receivers,Transceivers'
+PRP Manufacturer 'Microchip'
+PRP Manufacturer_URL 'http://www.microchip.com/'
+PRP Mounting_Type 'SurfaceMount'
+PRP Number_of_Drivers/Receivers '4/4'
+PRP Other_Names '638-1084'
+PRP Package_/_Case '24-VFQFNExposedPad'
+PRP Package_Description '24-Pin Quad Flat No-lead Package, Body 4 x 4 mm, Pitch 0.5 mm'
+PRP Package_Reference 'QFN-24'
+PRP Packaging 'Tray'
+PRP Protocol 'RMII'
+PRP Series '-'
+PRP Standard_Package '490'
+PRP Supplier_Device_Package '24-QFN(4x4)'
+PRP Type 'Transceiver'
+PRP Voltage_-_Supply '1.6V~3.6V'
+TOP 0 28.07109194 16.51609346 180 N 13 3 1
+TOP 1 28.57109094 16.51609346 180 N 23 1 2
+TOP 2 29.07109248 16.51609346 180 N 21 1 3
+TOP 3 29.57109148 16.51609346 180 N 31 2 4
+TOP 4 30.07109302 16.51609346 180 N 32 1 5
+TOP 5 30.57109202 16.51609346 180 N 14 2 6
+TOP 6 31.20359266 17.1485941 270 N 38 1 7
+TOP 7 31.20359266 17.6485931 270 N 39 2 8
+TOP 8 31.20359266 18.14859464 270 N 51 5 9
+TOP 9 31.20359266 18.64859364 270 N 0 36 10
+TOP 10 31.20359266 19.14859518 270 N 2 1 11
+TOP 11 31.20359266 19.64859418 270 N 11 1 12
+TOP 12 30.57109202 20.28109482 180 N 10 1 13
+TOP 13 30.07109302 20.28109482 180 N 33 1 14
+TOP 14 29.57109148 20.28109482 180 N 37 7 15
+TOP 15 29.07109248 20.28109482 180 N 45 1 16
+TOP 16 28.57109094 20.28109482 180 N 44 1 17
+TOP 17 28.07109194 20.28109482 180 N 43 1 18
+TOP 18 27.4385913 19.64859418 270 N 13 2 19
+TOP 19 27.4385913 19.14859518 270 N 35 1 20
+TOP 20 27.4385913 18.64859364 270 N 36 1 21
+TOP 21 27.4385913 18.14859464 270 N 41 1 22
+TOP 22 27.4385913 17.6485931 270 N 42 1 23
+TOP 23 27.4385913 17.1485941 270 N 27 2 24
+TOP 24 29.32109198 18.39859414 270 N 4 16 25
+#
+# CMP 9
+CMP 6 65.85169202 13.82789462 180 N U2 CP2102N-A02-GQFN24R ;0=1,1=0.0000
+PRP Ambient_Temperature_Range_High '85°C'
+PRP Height '800µm'
+PRP Interface 'I2C, RS-485, UART, USB'
+PRP Lifecycle_Status 'Production'
+PRP Manufacturer_Lifecycle_Status 'FULL PRODUCTION'
+PRP Max_Junction_Temperature_(Tj) '105°C'
+PRP Max_Operating_Temperature '85°C'
+PRP Max_Supply_Voltage '3.6V'
+PRP Min_Operating_Temperature '-40°C'
+PRP Min_Supply_Voltage '1.71V'
+PRP NexarPartId '99772192'
+PRP Number_of_Digital_IO '4'
+PRP Schedule_B '8542390000, 8542390000'
+TOP 0 67.8016932 12.57789458 180 N 0 19 1
+TOP 1 67.8016932 13.07789358 180 N 4 7 2
+TOP 2 67.81715926 13.57789512 180 N 49 1 3
+TOP 3 67.8016932 14.07789412 180 N 50 1 4
+TOP 4 67.8016932 14.57789566 180 N 51 20 5
+TOP 5 68.07669138 15.07789466 180 N 51 15 6
+TOP 6 67.10169206 15.7778958 180 N 51 21 7
+TOP 7 66.60169306 15.7778958 180 N 30 3 8
+TOP 8 66.10169152 15.79336186 180 N 28 2 9
+TOP 9 65.60169252 15.7778958 180 N 0 17 10
+TOP 10 65.10169098 15.7778958 180 N 0 16 11
+TOP 11 64.60169198 16.05289398 180 N 0 26 12
+TOP 12 63.90169084 15.07789466 180 N 40 2 13
+TOP 13 63.90169084 14.57789566 180 N 46 2 14
+TOP 14 63.88622478 14.07789412 180 N 0 15 15
+TOP 15 63.90169084 13.57789512 180 N 0 14 16
+TOP 16 63.90169084 13.07789358 180 N 0 13 17
+TOP 17 63.88622478 12.57789458 180 N 0 18 18
+TOP 18 64.60169198 11.87789344 180 N 0 42 19
+TOP 19 65.10169098 11.87789344 180 N 48 2 20
+TOP 20 65.60169252 11.86242738 180 N 47 2 21
+TOP 21 66.10169152 11.87789344 180 N 0 38 22
+TOP 22 66.60169306 11.87789344 180 N 0 37 23
+TOP 23 67.10169206 11.86242738 180 N 0 40 24
+TOP 24 65.85169202 13.82789462 180 N 4 10 25
+#
+# CMP 10
+CMP 25 64.54663494 25.3844933 270 N U1 Voltage-Regulator_Enable ;0=1,1=1.2000
+PRP Component_Type 'Standard'
+PRP Datasheet 'https://diotec.com/en/productlist/VR.html'
+PRP Design_Item_ID 'Voltage-Regulator_Enable'
+PRP ki_description 'Voltage Regulator With Enable Function SOT-23-5'
+PRP ki_keywords 'Voltage Regulator With Enable Function SOT-23-5'
+PRP Pins '5'
+PRP Reference 'U'
+PRP Source 'voltage-regulator_enable.SchLib'
+PRP Supplier ''
+PRP Value 'LDI....EN'
+TOP 0 63.5966343 24.03449346 180 N 15 5 1
+TOP 1 64.54663494 24.03449346 180 N 4 45 2
+TOP 2 65.49663304 24.03449346 180 N 15 4 3
+TOP 3 65.49663304 26.73449314 180 N 0 23 4
+TOP 4 63.5966343 26.73449314 180 N 51 19 5
+#
+# CMP 11
+CMP 0 75.9864114 36.91338312 270 N SW2 430156043736 ;0=2,1=4.3000
+PRP Actuator_Material 'Liquid Crystal Polymer, Polymer'
+PRP Contact_Current_Rating '50mA'
+PRP Contact_Material 'Steel'
+PRP Contact_Plating 'Silver'
+PRP Current_Rating '50mA'
+PRP Diameter '3.5mm'
+PRP Height '4.3mm'
+PRP Illumination_Type 'Illuminated, Non-Illuminated'
+PRP Insulation_Resistance '100MO'
+PRP Length '6.2mm'
+PRP Lifecycle_Status 'Production'
+PRP Manufacturer_Lifecycle_Status 'ACTIVE'
+PRP Max_Operating_Temperature '85°C'
+PRP Mechanical_Life '200kcycles'
+PRP Min_Operating_Temperature '-40°C'
+PRP Mount 'Through Hole'
+PRP Packaging 'Bulk'
+PRP REACH_SVHC 'No'
+PRP RoHS 'Compliant'
+PRP Switch_Function 'Off-Mom'
+PRP Switch_Travel '250µm'
+PRP Termination 'PC Pin'
+PRP Throw_Configuration 'SPST'
+PRP Voltage_Rating '12V'
+PRP Width '6.2mm'
+PRP YEOL '1 = Estimated lifetime > 10 years'
+TOP 0 73.73641082 33.663382 270 N 5 2 A1
+TOP 1 73.73641082 40.16338424 270 N 5 1 A2
+TOP 2 78.23641198 33.663382 270 N 4 32 B1
+TOP 3 78.23641198 40.16338424 270 N 4 33 B2
+#
+# CMP 12
+CMP 0 24.3839873 33.43938702 0 N SW1 430156043736 ;0=2,1=4.3000
+PRP Actuator_Material 'Liquid Crystal Polymer, Polymer'
+PRP Contact_Current_Rating '50mA'
+PRP Contact_Material 'Steel'
+PRP Contact_Plating 'Silver'
+PRP Current_Rating '50mA'
+PRP Diameter '3.5mm'
+PRP Height '4.3mm'
+PRP Illumination_Type 'Illuminated, Non-Illuminated'
+PRP Insulation_Resistance '100MO'
+PRP Length '6.2mm'
+PRP Lifecycle_Status 'Production'
+PRP Manufacturer_Lifecycle_Status 'ACTIVE'
+PRP Max_Operating_Temperature '85°C'
+PRP Mechanical_Life '200kcycles'
+PRP Min_Operating_Temperature '-40°C'
+PRP Mount 'Through Hole'
+PRP Packaging 'Bulk'
+PRP REACH_SVHC 'No'
+PRP RoHS 'Compliant'
+PRP Switch_Function 'Off-Mom'
+PRP Switch_Travel '250µm'
+PRP Termination 'PC Pin'
+PRP Throw_Configuration 'SPST'
+PRP Voltage_Rating '12V'
+PRP Width '6.2mm'
+PRP YEOL '1 = Estimated lifetime > 10 years'
+TOP 0 21.13398618 35.6893876 0 N 37 6 A1
+TOP 1 27.63398842 35.6893876 0 N 37 1 A2
+TOP 2 21.13398618 31.18938644 0 N 4 13 B1
+TOP 3 27.63398842 31.18938644 0 N 4 15 B2
+#
+# CMP 13
+CMP 13 53.09879906 5.7404 180 N R18 RCP0603W50R0GEB ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.81mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.023inch'
+PRP Length '0.063inch'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '3.9W'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Terminations '2'
+PRP Packaging 'Cut Tape'
+PRP Power_Rating '3.9W'
+PRP Resistance '50R'
+PRP Resistor_Type 'Thick Film'
+PRP Series 'RCP'
+PRP Technology 'THICK FILM'
+PRP Temperature_Coefficient '150ppm/°C'
+PRP Termination 'Solder'
+PRP Tolerance '2%'
+PRP Width '0.032inch'
+TOP 0 53.87379878 5.7404 180 N 20 1 1
+TOP 1 52.32379934 5.7404 180 N 9 0 2
+#
+# CMP 14
+CMP 13 32.54439008 32.85028736 180 N R17 RCP0603W50R0GEB ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.81mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.023inch'
+PRP Length '0.063inch'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '3.9W'
+PRP Min_Operating_Temperature '-55°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Terminations '2'
+PRP Packaging 'Cut Tape'
+PRP Power_Rating '3.9W'
+PRP Resistance '50R'
+PRP Resistor_Type 'Thick Film'
+PRP Series 'RCP'
+PRP Technology 'THICK FILM'
+PRP Temperature_Coefficient '150ppm/°C'
+PRP Termination 'Solder'
+PRP Tolerance '2%'
+PRP Width '0.032inch'
+TOP 0 33.3193898 32.85028736 180 N 19 1 1
+TOP 1 31.76939036 32.85028736 180 N 51 8 2
+#
+# CMP 15
+CMP 22 66.0867741 32.04863034 90 N R16 RC0603JR-07330RL ;0=1,1=0.5500
+PRP Automotive_Qualification_Standard '-'
+PRP Datasheet_URL 'http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_7.pdf'
+PRP Datasheet_Version 'Rev. 7, 05/2017'
+PRP Manufacturer 'Yageo'
+PRP Manufacturer_URL 'http://www.yageo.com/'
+PRP Mounting_Technology 'SurfaceMount'
+PRP MSL 'MSL1-Unlimited'
+PRP Package_Description '2-Pin Surface Mount Device, Body 1.6 x 0.8 mm'
+PRP Package_Reference '0603'
+PRP Packaging 'CutTape'
+PRP Power_Rating '100mW'
+PRP Product_Range 'RCSeries'
+PRP Resistance '330ohm'
+PRP Resistance_Tolerance '±5%'
+PRP Resistor_Case_Style '0603[1608Metric]'
+PRP Resistor_Element_Type 'ThickFilm'
+PRP SVHC 'ToBeAdvised'
+PRP Temperature_Coefficient '±100ppm/°C'
+PRP Voltage_Rating '50V'
+TOP 0 66.0867741 32.69863158 0 N 18 1 1
+TOP 1 66.0867741 31.39863164 0 N 51 25 2
+#
+# CMP 16
+CMP 22 32.54439008 35.10028794 180 N R15 RC0603JR-07330RL ;0=1,1=0.5500
+PRP Automotive_Qualification_Standard '-'
+PRP Datasheet_URL 'http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_7.pdf'
+PRP Datasheet_Version 'Rev. 7, 05/2017'
+PRP Manufacturer 'Yageo'
+PRP Manufacturer_URL 'http://www.yageo.com/'
+PRP Mounting_Technology 'SurfaceMount'
+PRP MSL 'MSL1-Unlimited'
+PRP Package_Description '2-Pin Surface Mount Device, Body 1.6 x 0.8 mm'
+PRP Package_Reference '0603'
+PRP Packaging 'CutTape'
+PRP Power_Rating '100mW'
+PRP Product_Range 'RCSeries'
+PRP Resistance '330ohm'
+PRP Resistance_Tolerance '±5%'
+PRP Resistor_Case_Style '0603[1608Metric]'
+PRP Resistor_Element_Type 'ThickFilm'
+PRP SVHC 'ToBeAdvised'
+PRP Temperature_Coefficient '±100ppm/°C'
+PRP Voltage_Rating '50V'
+TOP 0 33.19439132 35.10028794 90 N 17 1 1
+TOP 1 31.89439138 35.10028794 90 N 51 7 2
+#
+# CMP 17
+CMP 12 67.62669228 17.90711938 0 N R14 RC0603FR-0720KL ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Rectangular'
+PRP Depth '0.8mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.022inch'
+PRP Lead_Free 'Lead Free'
+PRP Length '0.063inch'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '100mW'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Pins '2'
+PRP Number_of_Terminations '2'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Power_Rating '100mW'
+PRP REACH_SVHC 'No SVHC'
+PRP Resistance '20kR'
+PRP Resistance_Tolerance '1%'
+PRP Resistor_Type 'Thick Film'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'RC'
+PRP Size_Code '0603'
+PRP Technology 'THICK FILM'
+PRP Temperature_Coefficient '100ppm/°C'
+PRP Termination 'SMD/SMT'
+PRP Tolerance '1%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Width '0.031inch'
+TOP 0 66.94998548 17.90711938 0 N 30 1 1
+TOP 1 68.30339908 17.90711938 0 N 1 3 2
+#
+# CMP 18
+CMP 12 43.4594 7.5159235 0 N R8 RC0603FR-0710KL ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Construction 'Rectangular'
+PRP Depth '0.8mm'
+PRP Features 'Moisture Resistant'
+PRP Height '0.45mm'
+PRP Lead_Free 'Lead Free'
+PRP Lead_Pitch '0.3mm'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '155°C'
+PRP Max_Power_Dissipation '100mW'
+PRP Military_Standard 'Not'
+PRP Min_Operating_Temperature '-55°C'
+PRP Number_of_Pins '2'
+PRP Number_of_Terminations '2'
+PRP Packaging 'Tape and Reel'
+PRP Power_Rating '100mW'
+PRP Resistance '10kR'
+PRP Resistance_Tolerance '1%'
+PRP Resistor_Type 'Thick Film'
+PRP RoHS_Compliant 'Yes'
+PRP Series 'RC'
+PRP Size_Code '0603'
+PRP Temperature_Coefficient '100ppm/°C'
+PRP Termination 'SMD/SMT'
+PRP Tolerance '1%'
+PRP Voltage_Rating '75V'
+PRP Voltage_Rating_(DC) '50V'
+PRP Weight '7.1E-05oz'
+PRP Width '0.8mm'
+TOP 0 42.7826932 7.5159235 0 N 37 4 1
+TOP 1 44.1361068 7.5159235 0 N 51 13 2
+#
+# CMP 19
+CMP 24 24.71629296 16.3222559 180 N R7 RK73H1JTTD1212F ;0=1,1=0.5500
+PRP Manufacturer 'KOA Speer'
+PRP Part_Number 'RK73H1JTTD1212F'
+TOP 0 25.466294 16.3222559 90 N 27 1 1
+TOP 1 23.96629446 16.3222559 90 N 4 56 2
+#
+# CMP 20
+CMP 22 8.09069248 30.64429482 0 N R2 RC0603JR-07330RL ;0=1,1=0.5500
+PRP Automotive_Qualification_Standard '-'
+PRP Datasheet_URL 'http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_7.pdf'
+PRP Datasheet_Version 'Rev. 7, 05/2017'
+PRP Manufacturer 'Yageo'
+PRP Manufacturer_URL 'http://www.yageo.com/'
+PRP Mounting_Technology 'SurfaceMount'
+PRP MSL 'MSL1-Unlimited'
+PRP Package_Description '2-Pin Surface Mount Device, Body 1.6 x 0.8 mm'
+PRP Package_Reference '0603'
+PRP Packaging 'CutTape'
+PRP Power_Rating '100mW'
+PRP Product_Range 'RCSeries'
+PRP Resistance '330ohm'
+PRP Resistance_Tolerance '±5%'
+PRP Resistor_Case_Style '0603[1608Metric]'
+PRP Resistor_Element_Type 'ThickFilm'
+PRP SVHC 'ToBeAdvised'
+PRP Temperature_Coefficient '±100ppm/°C'
+PRP Voltage_Rating '50V'
+TOP 0 7.44069124 30.64429482 270 N 22 1 1
+TOP 1 8.74069118 30.64429482 270 N 4 14 2
+#
+# CMP 21
+CMP 22 8.09069248 8.88075186 0 N R1 RC0603JR-07330RL ;0=1,1=0.5500
+PRP Automotive_Qualification_Standard '-'
+PRP Datasheet_URL 'http://www.yageo.com/documents/recent/PYu-RC_Group_51_RoHS_L_7.pdf'
+PRP Datasheet_Version 'Rev. 7, 05/2017'
+PRP Manufacturer 'Yageo'
+PRP Manufacturer_URL 'http://www.yageo.com/'
+PRP Mounting_Technology 'SurfaceMount'
+PRP MSL 'MSL1-Unlimited'
+PRP Package_Description '2-Pin Surface Mount Device, Body 1.6 x 0.8 mm'
+PRP Package_Reference '0603'
+PRP Packaging 'CutTape'
+PRP Power_Rating '100mW'
+PRP Product_Range 'RCSeries'
+PRP Resistance '330ohm'
+PRP Resistance_Tolerance '±5%'
+PRP Resistor_Case_Style '0603[1608Metric]'
+PRP Resistor_Element_Type 'ThickFilm'
+PRP SVHC 'ToBeAdvised'
+PRP Temperature_Coefficient '±100ppm/°C'
+PRP Voltage_Rating '50V'
+TOP 0 7.44069124 8.88075186 270 N 24 1 1
+TOP 1 8.74069118 8.88075186 270 N 4 61 2
+#
+# CMP 22
+CMP 19 75.57049148 28.93449128 270 N P1 S2B-PH-K-S(LF)(SN) ;0=2,1=4.8000
+PRP Case/Package 'S2B-PH-K-S'
+PRP Connector_Type 'Header'
+PRP Datasheet_URL 'http://www.jst-mfg.com/product/pdf/eng/ePH.pdf'
+PRP Datasheet_Version 'Dec-12'
+PRP Gender 'Male'
+PRP Manufacturer 'Japan Solderless Terminals'
+PRP Max_Current_Rating ''
+PRP Max_Operating_Temperature '85°C'
+PRP Min_Operating_Temperature '-25°C'
+PRP Mounting_Technology 'SM'
+PRP Package_Description 'Male Header, Pitch 2 mm, 1 x 2 Position, Height 4.8 mm, Tail Length 3.4 mm'
+PRP Package_Reference 'S2B-PH-K-S'
+PRP Pins ''
+PRP RoHS_Compliant 'Unknown'
+PRP Voltage_Rating ''
+TOP 0 73.12048876 27.93449074 270 N 4 35 1
+TOP 1 73.12048876 29.93449182 270 N 16 0 2
+#
+# CMP 23
+CMP 7 48.34989314 21.33900482 270 N MD1 ESP32-WROOM-32UE_(4MB) ;0=1,1=0.0000
+TOP 0 39.93989218 12.58900454 270 N 4 55 1
+TOP 1 41.20989218 12.58900454 270 N 51 18 2
+TOP 2 42.47989218 12.58900454 270 N 37 3 3
+TOP 3 43.74989218 12.58900454 270 N 0 31 4
+TOP 4 45.01989218 12.58900454 270 N 0 34 5
+TOP 5 46.28989218 12.58900454 270 N 8 1 6
+TOP 6 47.55989218 12.58900454 270 N 0 35 7
+TOP 7 48.82989218 12.58900454 270 N 9 1 8
+TOP 8 50.09989218 12.58900454 270 N 34 1 9
+TOP 9 51.36989218 12.58900454 270 N 39 1 10
+TOP 10 52.63989218 12.58900454 270 N 38 2 11
+TOP 11 53.90989218 12.58900454 270 N 2 2 12
+TOP 12 55.17989218 12.58900454 270 N 7 0 13
+TOP 13 56.44989218 12.58900454 270 N 0 32 14
+TOP 14 57.69989222 15.62900608 270 N 4 11 15
+TOP 15 57.69989222 16.89900608 270 N 6 1 16
+TOP 16 57.69989222 25.78900608 270 N 0 30 23
+TOP 17 57.69989222 27.05900608 270 N 0 29 24
+TOP 18 56.44989218 30.0890051 270 N 5 3 25
+TOP 19 55.17989218 30.0890051 270 N 11 2 26
+TOP 20 53.90989218 30.0890051 270 N 3 1 27
+TOP 21 52.63989218 30.0890051 270 N 0 33 28
+TOP 22 51.36989218 30.0890051 270 N 0 28 29
+TOP 23 50.09989218 30.0890051 270 N 10 2 30
+TOP 24 48.82989218 30.0890051 270 N 44 2 31
+TOP 25 46.28989218 30.0890051 270 N 45 2 33
+TOP 26 45.01989218 30.0890051 270 N 47 1 34
+TOP 27 43.74989218 30.0890051 270 N 48 1 35
+TOP 28 42.47989218 30.0890051 270 N 43 2 36
+TOP 29 41.20989218 30.0890051 270 N 0 27 37
+TOP 30 39.93989218 30.0890051 270 N 4 12 38
+TOP 31 45.879893 18.43900554 270 N 4 24 39
+TOP 32 45.879893 19.83900528 270 N 4 20 39
+TOP 33 45.879893 21.23900502 270 N 4 6 39
+TOP 34 47.27989274 18.43900554 270 N 4 19 39
+TOP 35 47.27989274 19.83900528 270 N 4 21 39
+TOP 36 47.27989274 21.23900502 270 N 4 4 39
+TOP 37 48.67989248 18.43900554 270 N 4 48 39
+TOP 38 48.67989248 19.83900528 270 N 4 44 39
+TOP 39 48.67989248 21.23900502 270 N 4 43 39
+#
+# CMP 24
+CMP 16 55.8038 9.0678 0 N J3 TSW-102-12-T-S ;0=2,1=0.0000
+PRP Contact_Material 'Bronze'
+PRP Contact_Plating 'Tin'
+PRP Gender 'Male'
+PRP Mount 'Through Hole'
+PRP Number_of_Contacts '2'
+PRP Number_of_Rows '1'
+PRP Packaging 'Bulk'
+PRP Pitch '2.54mm'
+PRP Radiation_Hardening 'No'
+PRP REACH_SVHC 'No SVHC'
+PRP RoHS_Compliant 'Yes'
+PRP Termination 'Solder'
+TOP 0 54.5338 9.0678 0 N 34 0 1
+TOP 1 57.0738 9.0678 0 N 4 3 2
+#
+# CMP 25
+CMP 17 77.7263495 13.82412018 270 N J2 USB4085-GF-A ;0=2,1=0.0000
+PRP Contact_Material 'Copper Alloy'
+PRP Contact_Plating 'Gold'
+PRP Gender 'Receptacle'
+PRP Number_of_Positions '16'
+PRP Orientation 'Right Angle'
+PRP USB_Standard 'USB 2.0'
+TOP 0 74.68134924 9.49911994 270 N 4 41 1
+TOP 1 74.68134924 18.14912042 270 N 4 34 2
+TOP 2 78.0613501 9.49911994 270 N 4 40 3
+TOP 3 78.0613501 18.14912042 270 N 4 27 4
+TOP 4 73.70134866 10.84911978 270 N 4 42 A1
+TOP 5 73.70134866 11.69912062 270 N 1 2 A4
+TOP 6 73.70134866 12.54911892 270 N 25 0 A5
+TOP 7 73.70134866 13.39911976 270 N 49 2 A6
+TOP 8 73.70134866 14.2491206 270 N 50 2 A7
+TOP 9 73.70134866 15.09912144 270 N 0 22 A8
+TOP 10 73.70134866 15.94911974 270 N 1 1 A9
+TOP 11 73.70134866 16.79912058 270 N 4 39 A12
+TOP 12 75.0513485 16.79912058 270 N 4 47 B1
+TOP 13 75.0513485 15.94911974 270 N 1 0 B4
+TOP 14 75.0513485 15.09912144 270 N 26 0 B5
+TOP 15 75.0513485 14.2491206 270 N 49 3 B6
+TOP 16 75.0513485 13.39911976 270 N 50 3 B7
+TOP 17 75.0513485 12.54911892 270 N 0 21 B8
+TOP 18 75.0513485 11.69912062 270 N 1 5 B9
+TOP 19 75.0513485 10.84911978 270 N 4 8 B12
+#
+# CMP 26
+CMP 2 11.31649248 19.6535929 90 N J1 ARJM11D7-009-AB-EW2 ;0=2,1=13.8000
+PRP Availability 'Unavailable'
+PRP Case/Package 'None'
+PRP Component_Type 'Standard'
+PRP Design_Item_ID 'ARJM11D7-009-AB-EW2'
+PRP MF '{_manufacturer_: u_Abracon LLC_}'
+PRP MP 'ARJM11D7-009-AB-EW2'
+PRP Pins '14'
+PRP Price 'None'
+PRP Source 'ARJM11D7-009-AB-EW2.SchLib'
+PRP Value ''
+TOP 0 20.20649248 15.2085929 90 N 42 2 1
+TOP 1 17.66649248 16.4785929 90 N 41 2 2
+TOP 2 20.20649248 17.7485929 90 N 36 2 3
+TOP 3 17.66649248 19.0185929 90 N 12 0 4
+TOP 4 20.20649248 20.2885929 90 N 12 1 5
+TOP 5 17.66649248 21.5585929 90 N 35 2 6
+TOP 6 20.20649248 22.8285929 90 N 0 24 7
+TOP 7 17.66649248 24.0985929 90 N 4 18 8
+TOP 8 8.77649248 26.4385933 90 N 21 2 9
+TOP 9 6.74649146 26.4385933 90 N 22 0 10
+TOP 10 8.77649248 12.8685925 90 N 23 2 11
+TOP 11 6.74649146 12.8685925 90 N 24 0 12
+TOP 12 11.31649248 13.9385929 90 N 0 25 empty-1
+TOP 13 11.31649248 25.3685929 90 N 0 20 empty-2
+TOP 14 14.36649146 27.50359244 90 N 4 17 SH1
+TOP 15 14.36649146 11.80359336 90 N 4 52 SH2
+#
+# CMP 27
+CMP 10 26.92735788 11.80359336 180 N FB2 MI0603L221R-10 ;0=1,1=0.0000
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Core_Material 'Ferrite'
+PRP Current_Rating '2A'
+PRP DC_Resistance_(DCR) '50mR'
+PRP Depth '0.8mm'
+PRP Height '0.8mm'
+PRP Impedance '220R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Material 'Ferrite'
+PRP Max_Current_Rating '2A'
+PRP Max_DC_Current '2A'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-40°C'
+PRP Mount 'Surface Mount'
+PRP Number_of_Lines '1'
+PRP Package_Quantity '1'
+PRP Packaging 'Tape and Reel'
+PRP Shielding 'Unshielded'
+PRP Termination 'SMD/SMT'
+PRP Test_Frequency '100MHz'
+PRP Weight '0.000192oz'
+PRP Width '0.031inch'
+TOP 0 27.72735882 11.80359336 180 N 13 5 1
+TOP 1 26.12735694 11.80359336 180 N 51 30 2
+#
+# CMP 28
+CMP 9 53.09879906 3.39838284 0 N D6 LTW-C191DS5 ;0=1,1=0.0000
+PRP Automotive 'No'
+PRP Category 'Diode'
+PRP Colour 'White'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'http://optoelectronics.liteon.com/upload/download/DS22-2006-062/LTW-C191DS5.PDF'
+PRP Device_Class_L1 'Optoelectronics'
+PRP Device_Class_L2 'LEDs'
+PRP Device_Class_L3 'unset'
+PRP Digikey_Description 'LED WHITE CHIP SMD'
+PRP Forward_Current '20mA'
+PRP Forward_Voltage '3.15V'
+PRP Height '0.65mm'
+PRP Lead_Free 'Yes'
+PRP Led_Orientation 'Top View'
+PRP Luminous_Intensity '71-180mcd'
+PRP Manufacturer 'Lite-On'
+PRP Manufacturer_Part_Number 'LTW-C191DS5'
+PRP Mouser_Description 'Standard LEDs - SMD White 65mcd'
+PRP Octopart 'https://octopart.com/ltw-c191ds5-lite-on-9287539'
+PRP Package 'LTW-C191DS5'
+PRP Power_Dissipation '72mW'
+PRP Reverse_Voltage '5V'
+PRP RoHS 'TRUE'
+PRP Temperature '-30°C to +85°C'
+PRP Temperature_Range_High '+85°C'
+PRP Temperature_Range_Low '-30°C'
+PRP Viewing_Angle '130°'
+TOP 0 52.34880056 3.39838284 0 N 4 5 1
+TOP 1 53.8488001 3.39838284 0 N 20 0 2
+#
+# CMP 29
+CMP 9 35.66864342 32.85028736 180 N D5 LTW-C191DS5 ;0=1,1=0.0000
+PRP Automotive 'No'
+PRP Category 'Diode'
+PRP Colour 'White'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'http://optoelectronics.liteon.com/upload/download/DS22-2006-062/LTW-C191DS5.PDF'
+PRP Device_Class_L1 'Optoelectronics'
+PRP Device_Class_L2 'LEDs'
+PRP Device_Class_L3 'unset'
+PRP Digikey_Description 'LED WHITE CHIP SMD'
+PRP Forward_Current '20mA'
+PRP Forward_Voltage '3.15V'
+PRP Height '0.65mm'
+PRP Lead_Free 'Yes'
+PRP Led_Orientation 'Top View'
+PRP Luminous_Intensity '71-180mcd'
+PRP Manufacturer 'Lite-On'
+PRP Manufacturer_Part_Number 'LTW-C191DS5'
+PRP Mouser_Description 'Standard LEDs - SMD White 65mcd'
+PRP Octopart 'https://octopart.com/ltw-c191ds5-lite-on-9287539'
+PRP Package 'LTW-C191DS5'
+PRP Power_Dissipation '72mW'
+PRP Reverse_Voltage '5V'
+PRP RoHS 'TRUE'
+PRP Temperature '-30°C to +85°C'
+PRP Temperature_Range_High '+85°C'
+PRP Temperature_Range_Low '-30°C'
+PRP Viewing_Angle '130°'
+TOP 0 36.41864192 32.85028736 180 N 46 1 1
+TOP 1 34.91864238 32.85028736 180 N 19 0 2
+#
+# CMP 30
+CMP 9 65.11052256 34.7726 0 N D4 LTW-C191DS5 ;0=1,1=0.0000
+PRP Automotive 'No'
+PRP Category 'Diode'
+PRP Colour 'White'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'http://optoelectronics.liteon.com/upload/download/DS22-2006-062/LTW-C191DS5.PDF'
+PRP Device_Class_L1 'Optoelectronics'
+PRP Device_Class_L2 'LEDs'
+PRP Device_Class_L3 'unset'
+PRP Digikey_Description 'LED WHITE CHIP SMD'
+PRP Forward_Current '20mA'
+PRP Forward_Voltage '3.15V'
+PRP Height '0.65mm'
+PRP Lead_Free 'Yes'
+PRP Led_Orientation 'Top View'
+PRP Luminous_Intensity '71-180mcd'
+PRP Manufacturer 'Lite-On'
+PRP Manufacturer_Part_Number 'LTW-C191DS5'
+PRP Mouser_Description 'Standard LEDs - SMD White 65mcd'
+PRP Octopart 'https://octopart.com/ltw-c191ds5-lite-on-9287539'
+PRP Package 'LTW-C191DS5'
+PRP Power_Dissipation '72mW'
+PRP Reverse_Voltage '5V'
+PRP RoHS 'TRUE'
+PRP Temperature '-30°C to +85°C'
+PRP Temperature_Range_High '+85°C'
+PRP Temperature_Range_Low '-30°C'
+PRP Viewing_Angle '130°'
+TOP 0 64.36052406 34.7726 0 N 4 30 1
+TOP 1 65.8605236 34.7726 0 N 18 0 2
+#
+# CMP 31
+CMP 9 35.66864342 35.10028794 180 N D3 LTW-C191DS5 ;0=1,1=0.0000
+PRP Automotive 'No'
+PRP Category 'Diode'
+PRP Colour 'White'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'http://optoelectronics.liteon.com/upload/download/DS22-2006-062/LTW-C191DS5.PDF'
+PRP Device_Class_L1 'Optoelectronics'
+PRP Device_Class_L2 'LEDs'
+PRP Device_Class_L3 'unset'
+PRP Digikey_Description 'LED WHITE CHIP SMD'
+PRP Forward_Current '20mA'
+PRP Forward_Voltage '3.15V'
+PRP Height '0.65mm'
+PRP Lead_Free 'Yes'
+PRP Led_Orientation 'Top View'
+PRP Luminous_Intensity '71-180mcd'
+PRP Manufacturer 'Lite-On'
+PRP Manufacturer_Part_Number 'LTW-C191DS5'
+PRP Mouser_Description 'Standard LEDs - SMD White 65mcd'
+PRP Octopart 'https://octopart.com/ltw-c191ds5-lite-on-9287539'
+PRP Package 'LTW-C191DS5'
+PRP Power_Dissipation '72mW'
+PRP Reverse_Voltage '5V'
+PRP RoHS 'TRUE'
+PRP Temperature '-30°C to +85°C'
+PRP Temperature_Range_High '+85°C'
+PRP Temperature_Range_Low '-30°C'
+PRP Viewing_Angle '130°'
+TOP 0 36.41864192 35.10028794 180 N 40 1 1
+TOP 1 34.91864238 35.10028794 180 N 17 0 2
+#
+# CMP 32
+CMP 15 69.68823502 28.5387415 270 N D2 PMEG3010BER,115 ;0=1,1=0.0000
+PRP Ambient_Temperature_Range_High '+150°C'
+PRP Ambient_Temperature_Range_Low '-55°C'
+PRP Automotive 'Yes'
+PRP Automotive_Grade 'Grade 0'
+PRP Capacitance '170pF'
+PRP Category 'Diode'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'https://assets.nexperia.com/documents/data-sheet/PMEG3010BER.pdf'
+PRP Device_Class_L1 'Discrete Semiconductors'
+PRP Device_Class_L2 'Diodes'
+PRP Device_Class_L3 'Schottky Diodes'
+PRP Digikey_Description 'DIODE SCHOTTKY 30V 1A SOD123W'
+PRP Footprint_Url 'https://assets.nexperia.com/documents/outline-drawing/SOD123W.pdf'
+PRP Forward_Current '1A'
+PRP Height '1.1mm'
+PRP Lead_Free 'Yes'
+PRP Manufacturer 'Nexperia'
+PRP Manufacturer_Part_Number 'PMEG3010BER,115'
+PRP Max_Junction_Temp '+150°C'
+PRP Max_Surge_Forward_Current '50A'
+PRP Octopart 'https://octopart.com/pmeg3010ber%2C115-nexperia-78741454'
+PRP Package 'SOD123W'
+PRP Peak_Reverse_Current '15uA'
+PRP Reverse_Voltage '30V'
+PRP RoHS 'TRUE'
+PRP Temperature 'to +150°C'
+PRP Temperature_Range_High '+150°C'
+PRP Value '170pF'
+TOP 0 69.68823502 27.13874176 270 N 15 2 1
+TOP 1 69.68823502 29.93874124 270 N 16 1 2
+#
+# CMP 33
+CMP 15 69.68823502 22.63449118 90 N D1 PMEG3010BER,115 ;0=1,1=0.0000
+PRP Ambient_Temperature_Range_High '+150°C'
+PRP Ambient_Temperature_Range_Low '-55°C'
+PRP Automotive 'Yes'
+PRP Automotive_Grade 'Grade 0'
+PRP Capacitance '170pF'
+PRP Category 'Diode'
+PRP ComponentLink2Description 'Datasheet'
+PRP ComponentLink2URL 'https://assets.nexperia.com/documents/data-sheet/PMEG3010BER.pdf'
+PRP Device_Class_L1 'Discrete Semiconductors'
+PRP Device_Class_L2 'Diodes'
+PRP Device_Class_L3 'Schottky Diodes'
+PRP Digikey_Description 'DIODE SCHOTTKY 30V 1A SOD123W'
+PRP Footprint_Url 'https://assets.nexperia.com/documents/outline-drawing/SOD123W.pdf'
+PRP Forward_Current '1A'
+PRP Height '1.1mm'
+PRP Lead_Free 'Yes'
+PRP Manufacturer 'Nexperia'
+PRP Manufacturer_Part_Number 'PMEG3010BER,115'
+PRP Max_Junction_Temp '+150°C'
+PRP Max_Surge_Forward_Current '50A'
+PRP Octopart 'https://octopart.com/pmeg3010ber%2C115-nexperia-78741454'
+PRP Package 'SOD123W'
+PRP Peak_Reverse_Current '15uA'
+PRP Reverse_Voltage '30V'
+PRP RoHS 'TRUE'
+PRP Temperature 'to +150°C'
+PRP Temperature_Range_High '+150°C'
+PRP Value '170pF'
+TOP 0 69.68823502 24.03449092 90 N 15 0 1
+TOP 1 69.68823502 21.23449144 90 N 1 4 2
+#
+# CMP 34
+CMP 3 67.44172694 24.83449186 90 N C15 0603YG105ZAT2A ;0=1,1=0.9000
+PRP Manufacturer 'AVX Interconnect / Elco'
+PRP Part_Number '0603YG105ZAT2A'
+TOP 0 67.44172694 25.4844931 0 N 4 26 1
+TOP 1 67.44172694 24.18449316 0 N 15 1 2
+#
+# CMP 35
+CMP 8 63.0774202 29.75749446 270 N C14 GRM188R61A106ME69J ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Dielectric 'X5R'
+PRP Length '1.6mm'
+PRP Thickness '800um'
+PRP Tolerance '20%'
+PRP Voltage_Rating_(DC) '10V'
+PRP Width '800um'
+TOP 0 63.0774202 29.15651522 270 N 51 9 1
+TOP 1 63.0774202 30.3584737 270 N 4 29 2
+#
+# CMP 36
+CMP 8 64.20652894 21.78445986 0 N C13 GRM188R61A106ME69J ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Dielectric 'X5R'
+PRP Length '1.6mm'
+PRP Thickness '800um'
+PRP Tolerance '20%'
+PRP Voltage_Rating_(DC) '10V'
+PRP Width '800um'
+TOP 0 63.6055497 21.78445986 0 N 15 3 1
+TOP 1 64.80750818 21.78445986 0 N 4 25 2
+#
+# CMP 37
+CMP 8 71.0020932 15.4947112 270 N C12 GRM188R61A106ME69J ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Dielectric 'X5R'
+PRP Length '1.6mm'
+PRP Thickness '800um'
+PRP Tolerance '20%'
+PRP Voltage_Rating_(DC) '10V'
+PRP Width '800um'
+TOP 0 71.0020932 14.89373196 270 N 51 17 1
+TOP 1 71.0020932 16.09569044 270 N 4 38 2
+#
+# CMP 38
+CMP 5 26.1663561 38.29175476 180 N C11 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 26.7800455 38.29175476 180 N 37 2 1
+TOP 1 25.5526667 38.29175476 180 N 4 22 2
+#
+# CMP 39
+CMP 5 71.1708 39.0398 90 N C10 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 71.1708 39.6534894 90 N 5 0 1
+TOP 1 71.1708 38.4261106 90 N 4 36 2
+#
+# CMP 40
+CMP 8 40.58471182 7.5159235 180 N C9 GRM188R61A106ME69J ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Dielectric 'X5R'
+PRP Length '1.6mm'
+PRP Thickness '800um'
+PRP Tolerance '20%'
+PRP Voltage_Rating_(DC) '10V'
+PRP Width '800um'
+TOP 0 41.18569106 7.5159235 180 N 51 24 1
+TOP 1 39.98373258 7.5159235 180 N 4 50 2
+#
+# CMP 41
+CMP 8 40.58471182 9.72017614 180 N C8 GRM188R61A106ME69J ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Dielectric 'X5R'
+PRP Length '1.6mm'
+PRP Thickness '800um'
+PRP Tolerance '20%'
+PRP Voltage_Rating_(DC) '10V'
+PRP Width '800um'
+TOP 0 41.18569106 9.72017614 180 N 51 23 1
+TOP 1 39.98373258 9.72017614 180 N 4 59 2
+#
+# CMP 42
+CMP 3 43.4593873 9.72868514 0 N C7 0603YG105ZAT2A ;0=1,1=0.9000
+PRP Manufacturer 'AVX Interconnect / Elco'
+PRP Part_Number '0603YG105ZAT2A'
+TOP 0 42.80938606 9.72868514 270 N 37 5 1
+TOP 1 44.109386 9.72868514 270 N 4 58 2
+#
+# CMP 43
+CMP 3 32.20838872 14.3275939 0 N C6 0603YG105ZAT2A ;0=1,1=0.9000
+PRP Manufacturer 'AVX Interconnect / Elco'
+PRP Part_Number '0603YG105ZAT2A'
+TOP 0 31.55838748 14.3275939 270 N 14 1 1
+TOP 1 32.85838742 14.3275939 270 N 4 51 2
+#
+# CMP 44
+CMP 8 26.99359092 9.45575198 180 N C5 GRM188R61A106ME69J ;0=1,1=0.0000
+PRP Capacitance '10uF'
+PRP Dielectric 'X5R'
+PRP Length '1.6mm'
+PRP Thickness '800um'
+PRP Tolerance '20%'
+PRP Voltage_Rating_(DC) '10V'
+PRP Width '800um'
+TOP 0 27.59457016 9.45575198 180 N 4 54 1
+TOP 1 26.39261168 9.45575198 180 N 51 14 2
+#
+# CMP 45
+CMP 5 33.39519102 18.00860508 0 N C4 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 32.78150162 18.00860508 0 N 51 6 1
+TOP 1 34.00888042 18.00860508 0 N 4 23 2
+#
+# CMP 46
+CMP 5 25.59135598 20.85729382 270 N C3 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 25.59135598 20.24360442 270 N 13 4 1
+TOP 1 25.59135598 21.47098322 270 N 4 62 2
+#
+# CMP 47
+CMP 5 27.16346358 13.9385929 180 N C2 0603B104K500CT ;0=1,1=0.0000
+PRP Capacitance '100nF'
+PRP Case_Code_(Imperial) '0603'
+PRP Case_Code_(Metric) '1608'
+PRP Case/Package '0603'
+PRP Depth '0.8mm'
+PRP Dielectric 'X7R'
+PRP Lead_Free 'Lead Free'
+PRP Length '1.6mm'
+PRP Max_Operating_Temperature '125°C'
+PRP Min_Operating_Temperature '-55°C'
+PRP Packaging 'Tape and Reel'
+PRP Radiation_Hardening 'No'
+PRP RoHS_Compliant 'Yes'
+PRP Series '-'
+PRP Tolerance '10%'
+PRP Voltage_Rating '50V'
+PRP Voltage_Rating_(DC) '50V'
+TOP 0 27.77715298 13.9385929 180 N 13 6 1
+TOP 1 26.54977418 13.9385929 180 N 4 57 2
+#
