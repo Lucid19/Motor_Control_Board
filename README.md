@@ -1,5 +1,5 @@
 # Logic Buck-Converter 🚀
-10/100 Ethernet Device used to signal to ESC/Motor Driver in an ROV enclosure to drive Brush/Brushless Motors. In principle used among other devices through a network switch and by commands sent from a main control unit on the surface. The board features diagnostic features such as leak detection to detect immediate certain leakage within a compartment and humidity sensor as an early warning mechanism of premature leaks.
+10/100 Ethernet Device used to signal to ESC/Motor Driver in an ROV enclosure to drive Brush/Brushless Motors. In principle used among other devices through a network switch and by commands sent from a main control unit on the surface. The board features diagnostic features such as leak detection to detect immediate certain leakage within a compartment and humidity sensor as an early warning mechanism of premature leaks from thermal and condensation effects.
 
 ## 📋 Features
 * ⚡ Input Voltage: 3.75V - 10V
