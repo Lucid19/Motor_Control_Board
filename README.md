@@ -3,6 +3,8 @@
 
 ## 📋 Features
 * ⚡ Input Voltage: 3.75V - 10V
+* ⚙️ Motor Control - Uses PWM to control motor speeds.
+* 💡 LED Indication - Has extra programmable LEDs which can be used for visual indication
 * 👷 Leak Detection - Analogue Peripheral for a basic leak detection (Variable Resistance/Capacitance)
 * 📟 Humidity Sensor - Interpreted through surface software as an early warning mechanism
 * 📏 Size - 81x46mm
@@ -11,6 +13,7 @@
 * Motor PWM and Signal GND - J3 
 * Leak Detection - P2 (3V3, Analogue Output, GND)
 * Power input - P1
+* GPIO32 - Controllable LED
 
 ## 📦 Key Components
 * TPS77833 - Regulator
